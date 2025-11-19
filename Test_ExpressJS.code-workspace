@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../MySQL"
+		},
+		{
+			"path": "../FE/node_fe_nextjs"
+		},
+		{
+			"path": "../BAI_TAP_NOP/Sequelize"
+		}
+	],
+	"settings": {}
+}
